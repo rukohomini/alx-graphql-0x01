@@ -1,4 +1,4 @@
-import { gql } from "@apollo/client";
+import { gql } from '@apollo/client';
 
 export const GET_EPISODES = gql`
   query getEpisodes($page: Int, $filter: FilterEpisode) {
